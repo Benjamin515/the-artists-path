@@ -1,0 +1,72 @@
+### Node / Package
+node_modules/
+.npm/
+.pnpm-store/
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+### Build outputs
+dist/
+build/
+out/
+.vercel/
+.turbo/
+.cache/
+.parcel-cache/
+.vite/
+
+### TypeScript
+*.tsbuildinfo
+lib/
+*.d.ts
+
+### Environment files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+### Logs
+logs/
+*.log
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+### Coverage and test output
+coverage/
+.nyc_output/
+coverage-final.json
+
+### Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~
+
+### OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+### Caches & local-only
+.eslintcache
+.cache-loader
+.storybook/build/
+
+### Package manager / lock caches
+.pnp.cjs
+.pnp.js
+
+### Misc
+*.tgz
+*.zip
+*.7z
+*.log
